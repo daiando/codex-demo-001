@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic",
+    sans-serif;
+  color: #1c2533;
+  background: radial-gradient(circle at top left, #f0f5ff, #f7f9fc 55%, #eef1f6);
+  min-height: 100vh;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
